@@ -1,0 +1,11 @@
+feedparser
+beautifulsoup4
+requests
+apscheduler
+pyyaml
+python-dotenv
+praw
+streamlit
+google-api-python-client
+google-auth
+anthropic
